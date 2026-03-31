@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #eee;
+    font-family: Arial, sans-serif;
+}
+
+.slider {
+    width: 800px;
+    height: 400px;
+    margin: 50px auto;
+    position: relative;
+    overflow: hidden;
+    background: #000;
+}
+
+.slides {
+    display: flex;
+    width: 300%;
+}
+
+.slides img {
+    width: 800px;
+    height: 400px;
+    object-fit: cover;
+}
+
+/* Navigation arrows */
+.nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 5;
+    user-select: none;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+/* Hover black areas */
+.hover-left,
+.hover-right {
+    position: absolute;
+    top: 0;
+    width: 80px;
+    height: 100%;
+    background: rgba(0, 0, 0, 0);
+    transition: background 0.3s;
+    z-index: 4;
+}
+
+.hover-left {
+    left: 0;
+}
+
+.hover-right {
+    right: 0;
+}
+
+.hover-left:hover,
+.hover-right:hover {
+    background: rgba(0, 0, 0, 0.4);
+}
+
+/* Dots */
+.dots {
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
+    text-align: center;
+    z-index: 6;
+}
+
+.dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    margin: 0 6px;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.dot.active {
+    background: white;
+}
+.slider {
+    width: 1200px;      /* increased width */
+    height: 500px;      /* increased height */
+    margin: 40px auto;
+    position: relative;
+    overflow: hidden;
+    background: #000;
+}
+
+.slides {
+    display: flex;
+    width: 300%;
+}
+
+.slides img {
+    width: 1200px;      /* same as slider width */
+    height: 500px;      /* same as slider height */
+    object-fit: cover;  /* keeps landscape look */
+}
